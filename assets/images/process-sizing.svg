@@ -1,0 +1,23 @@
+﻿<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 900' role='img' aria-label='Sizing'>
+  <defs>
+    <linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'>
+      <stop offset='0%' stop-color='#15243a'/>
+      <stop offset='100%' stop-color='#0d1627'/>
+    </linearGradient>
+    <linearGradient id='accent' x1='0' y1='0' x2='1' y2='1'>
+      <stop offset='0%' stop-color='#6dd1a4'/>
+      <stop offset='100%' stop-color='#2f3b8f'/>
+    </linearGradient>
+  </defs>
+  <rect width='1200' height='900' rx='48' fill='url(#bg)'/>
+  <circle cx='230' cy='190' r='120' fill='#6dd1a4' fill-opacity='.18'/>
+  <circle cx='960' cy='170' r='150' fill='#2f3b8f' fill-opacity='.14'/>
+  <rect x='120' y='620' width='960' height='90' rx='45' fill='url(#accent)' fill-opacity='.30'/>
+  <rect x='145' y='580' width='910' height='22' rx='11' fill='#e85c2a' fill-opacity='.70'/>
+  <rect x='180' y='485' width='830' height='28' rx='14' fill='#111827' fill-opacity='.58'/>
+  <path d='M120 720 C300 640, 520 770, 760 680 S1090 700, 1140 640' fill='none' stroke='#6dd1a4' stroke-width='34' stroke-linecap='round' stroke-opacity='.9'/>
+  <path d='M150 770 C350 690, 560 820, 820 730 S1090 740, 1130 710' fill='none' stroke='#2f3b8f' stroke-width='26' stroke-linecap='round' stroke-opacity='.72'/>
+  <rect x='860' y='80' width='220' height='64' rx='18' fill='#fff' fill-opacity='.12'/>
+  <text x='970' y='120' fill='#ffffff' font-size='28' font-family='Inter, Arial, sans-serif' text-anchor='middle'>Sizing</text>
+  <text x='600' y='840' fill='#ffffff' fill-opacity='.62' font-size='26' font-family='Inter, Arial, sans-serif' text-anchor='middle'>Placeholder illustration</text>
+</svg>
